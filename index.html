@@ -1,0 +1,668 @@
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.2.1/flowbite.min.css" rel="stylesheet">
+  <link rel="icon" type="image/x-icon" href="./img/logo.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="./style/style.css">
+
+  <style>
+    .dropdown {
+      position: relative;
+      display: inline-block;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      background-color: #024338;
+      min-width: 800px;
+      max-width: 100vw; /* تمنع الخروج من الشاشة */
+      box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+      z-index: 9999;
+      border-radius: 12px;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* Responsive */
+      gap: 20px;
+      max-height: 500px;
+      overflow-y: auto;
+      box-sizing: border-box;
+    }
+
+
+    .dropdown:hover .dropdown-content {
+      display: grid;
+    }
+
+    .menu-category {
+      background-color: rgba(255,255,255,0.1);
+      padding: 15px;
+      border-radius: 8px;
+    }
+
+    .menu-category h4 {
+      color: #D4AF37;
+      font-weight: bold;
+      margin-bottom: 10px;
+      font-size: 14px;
+      border-bottom: 2px solid #D4AF37;
+      padding-bottom: 5px;
+    }
+
+    .menu-category ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .menu-category li {
+      color: white;
+      padding: 4px 0;
+      font-size: 12px;
+      cursor: pointer;
+      transition: color 0.3s ease;
+    }
+
+    .menu-category li:hover {
+      color: #D4AF37;
+    }
+  </style>
+</head>
+
+  <body>
+    <header>
+      <!-- nav -->
+        <nav class="flex justify-between items-center bg-nav">
+          <!-- logo hush -->
+            <div class="logo_bar">
+                <img src="./img/logo.png" class="h-24 ms-5 img">
+            </div>
+            <!-- nav bar of list -->
+
+            <div class="list_bar">
+              <ul class="flex justify-between items-center">
+                <li class="transition transform hover:scale-110 duration-300 ease-in-out cursor-pointer">
+                  <a href="###" class="m-10 text-white font-bold uppercase">home</a>
+                </li>
+
+                <li class="dropdown  transform hover:scale-110 duration-300 ease-in-out cursor-pointer">
+                  <a href="###" class="m-15 text-white font-bold uppercase laptop_menu">menu</a>
+                  <div class="dropdown-content">
+
+                    <!-- ESPRESSO-BASED -->
+                    <div class="menu-category">
+                      <h4>ESPRESSO-BASED</h4>
+                      <ul>
+                        <li>Espresso</li>
+                        <li>Macchiato</li>
+                        <li>Cappuccino</li>
+                        <li>Café Latte</li>
+                        <li>Flavored Café Latte</li>
+                        <li>Salted Caramel Latte</li>
+                        <li>Flat White</li>
+                        <li>Cookies Latte</li>
+                        <li>Pistachio Latte</li>
+                        <li>Cinnamon Roll Latte</li>
+                        <li>Corto Classic</li>
+                        <li>Corto Flavour</li>
+                        <li>Spanish Latte</li>
+                        <li>Caramel Spanish Latte</li>
+                        <li>Spanish Latte with Pistachio</li>
+                        <li>Hazelnut Spanish Latte</li>
+                        <li>Dark Mocha</li>
+                        <li>White Mocha</li>
+                        <li>Caramel Macchiato</li>
+                        <li>Americano</li>
+                      </ul>
+                    </div>
+
+                    <!-- ICED COFFEE -->
+                    <div class="menu-category">
+                      <h4>ICED COFFEE</h4>
+                      <ul>
+                        <li>Iced Latte</li>
+                        <li>Iced Flat White</li>
+                        <li>Iced Mocha</li>
+                        <li>Iced Vanilla Latte</li>
+                        <li>Iced Caramel Latte</li>
+                        <li>Iced Cookies Latte</li>
+                        <li>Iced Pistachio Latte</li>
+                        <li>Iced Cinnamon Roll Latte</li>
+                        <li>Iced Salted Caramel</li>
+                        <li>Iced Caramel Macchiato</li>
+                        <li>Iced White Mocha</li>
+                        <li>Iced Spanish Latte</li>
+                        <li>Iced Spanish Pistachio</li>
+                        <li>Iced Spanish Caramel</li>
+                        <li>Iced Spanish Hazelnut</li>
+                      </ul>
+                    </div>
+
+                    <!-- FRAPPE -->
+                    <div class="menu-category">
+                      <h4>FRAPPE</h4>
+                      <ul>
+                        <li>Coffee Frappe</li>
+                        <li>Mocha Frappe</li>
+                        <li>White Mocha Frappe</li>
+                        <li>Caramel Frappe</li>
+                        <li>Cookies Frappe</li>
+                        <li>Salted Caramel Frappe</li>
+                        <li>Pistachio Frappe</li>
+                      </ul>
+                    </div>
+
+                    <!-- MATCHA -->
+                    <div class="menu-category">
+                      <h4>MATCHA</h4>
+                      <ul>
+                        <li>Hot Matcha</li>
+                        <li>Iced Matcha</li>
+                        <li>Iced Strawberry Matcha</li>
+                        <li>Matcha Spanish Latte</li>
+                        <li>Matcha White Chocolate Latte</li>
+                      </ul>
+                    </div>
+
+                    <!-- TURKISH COFFEE -->
+                    <div class="menu-category">
+                      <h4>Turkish Coffee</h4>
+                      <ul>
+                        <li>French Coffee</li>
+                        <li>Nutella Coffee</li>
+                        <li>Turkish Coffee D (Double)</li>
+                        <li>Turkish Coffee S (Single)</li>
+                      </ul>
+                    </div>
+
+                    <!-- NON-COFFEE DRINKS -->
+                    <div class="menu-category">
+                      <h4>Non-Coffee Drinks</h4>
+                      <ul>
+                        <li>Tea</li>
+                        <li>Flavored Tea</li>
+                        <li>Hot Chocolate Classic</li>
+                        <li>Hot Chocolate with Marshmallows</li>
+                        <li>Hot Chocolate with Cookies</li>
+                        <li>Salted Caramel Hot Chocolate</li>
+                        <li>Hot Chocolate with Nuts</li>
+                        <li>Iced Tea</li>
+                        <li>Iced Chocolate</li>
+                      </ul>
+                    </div>
+
+                    <!-- MILKSHAKES -->
+                    <div class="menu-category">
+                      <h4>Milkshakes</h4>
+                      <ul>
+                        <li>Vanilla</li>
+                        <li>Chocolate</li>
+                        <li>Caramel</li>
+                        <li>Blueberry</li>
+                        <li>Cookies & Cream</li>
+                        <li>Strawberry</li>
+                        <li>Nutella</li>
+                        <li>Kiwi Mango</li>
+                      </ul>
+                    </div>
+
+                    <!-- SMOOTHIES -->
+                    <div class="menu-category">
+                      <h4>Smoothies</h4>
+                      <ul>
+                        <li>Mango Passion Fruit</li>
+                        <li>Mango Kiwi</li>
+                        <li>Kiwi Passion Fruit</li>
+                        <li>Blueberry</li>
+                        <li>Passion Fruit</li>
+                        <li>Mango Peach</li>
+                        <li>Piña Colada</li>
+                        <li>Lemon Mint</li>
+                      </ul>
+                    </div>
+
+                    <!-- MOJITOS -->
+                    <div class="menu-category">
+                      <h4>Mojitos</h4>
+                      <ul>
+                        <li>Blueberry</li>
+                        <li>Passion Fruit</li>
+                        <li>Kiwi</li>
+                        <li>Peach</li>
+                        <li>Pineapple</li>
+                        <li>Passion Pineapple</li>
+                        <li>Mojito Red Bull</li>
+                      </ul>
+                    </div>
+
+                    <!-- DESSERTS -->
+                    <div class="menu-category">
+                      <h4>Desserts</h4>
+                      <ul>
+                        <li>Carrot Cake</li>
+                        <li>Honey Cake Classic</li>
+                        <li>Tiramisu Cake</li>
+                        <li>Truffle Cake</li>
+                        <li>Matelda Cake</li>
+                        <li>Éclair Nutella–Kinder</li>
+                        <li>Éclair Pistachio</li>
+                        <li>Chocolate Chunk Cookies</li>
+                        <li>English Cake</li>
+                        <li>Brownies</li>
+                        <li>San Sebastian Cake (Topping)</li>
+                        <li>San Sebastian Cake (Pistachio)</li>
+                      </ul>
+                    </div>
+
+                    <!-- CROFFLE -->
+                    <div class="menu-category">
+                      <h4>Croffle</h4>
+                      <ul>
+                        <li>Ferrero Rocher</li>
+                        <li>Smoked Turkey</li>
+                        <li>Nutella</li>
+                        <li>Feta & Zaatar</li>
+                        <li>Pistachio</li>
+                        <li>Mix Cheese</li>
+                        <li>White Chocolate</li>
+                        <li>Salami</li>
+                        <li>Kinder</li>
+                      </ul>
+                    </div>
+
+                    <!-- SANDWICHES -->
+                    <div class="menu-category">
+                      <h4>Sandwiches</h4>
+                      <ul>
+                        <li>Moroccan Chicken</li>
+                        <li>Smoked Chicken</li>
+                      </ul>
+                    </div>
+
+                    <!-- CROISSANT -->
+                    <div class="menu-category">
+                      <h4>Croissant</h4>
+                      <ul>
+                        <li>Plain</li>
+                        <li>Smoked Turkey</li>
+                        <li>Salami</li>
+                        <li>Feta Cheese</li>
+                        <li>Mix Cheese</li>
+                      </ul>
+                    </div>
+
+                    <!-- ADD-ONS -->
+                    <div class="menu-category">
+                      <h4>Add-Ons</h4>
+                      <ul>
+                        <li>Espresso</li>
+                        <li>Ice Cream</li>
+                        <li>Vegan Milk</li>
+                        <li>Flavour</li>
+                        <li>Whipping Cream</li>
+                        <li>Nutella</li>
+                        <li>Pistachio</li>
+                        <li>Boba</li>
+                      </ul>
+                    </div>
+
+                  </div>
+                </li>
+
+
+                <div class=" mobile_menu">
+                  <button id="openMenuBtn" class="m-15 text-white font-bold uppercase"> Menu</button>
+                  <div id="overlay_mobile"></div>
+                  <div id="sideMenu_mobile">
+                    <button id="closeMenuBtn">× Close</button>
+                    <ul class="dropdown_mobile transition transform hover:scale-110 duration-300 ease-in-out cursor-pointer flex flex-col items-start">
+                          <li class="m-15 text-white font-bold uppercase">
+
+                              <div class="dropdown-content_mobile">
+
+                              <!-- ESPRESSO-BASED -->
+                                  <div class="menu-category_mobile ">
+                                      <h4>ESPRESSO-BASED</h4>
+                                      <ul>
+                                      <li>Espresso</li>
+                                      <li>Macchiato</li>
+                                      <li>Cappuccino</li>
+                                      <li>Café Latte</li>
+                                      <li>Flavored Café Latte</li>
+                                      <li>Salted Caramel Latte</li>
+                                      <li>Flat White</li>
+                                      <li>Cookies Latte</li>
+                                      <li>Pistachio Latte</li>
+                                      <li>Cinnamon Roll Latte</li>
+                                      <li>Corto Classic</li>
+                                      <li>Corto Flavour</li>
+                                      <li>Spanish Latte</li>
+                                      <li>Caramel Spanish Latte</li>
+                                      <li>Spanish Latte with Pistachio</li>
+                                      <li>Hazelnut Spanish Latte</li>
+                                      <li>Dark Mocha</li>
+                                      <li>White Mocha</li>
+                                      <li>Caramel Macchiato</li>
+                                      <li>Americano</li>
+                                      </ul>
+                                  </div>
+
+                                  <!-- ICED COFFEE -->
+                                  <div class="menu-category_mobile">
+                                      <h4>ICED COFFEE</h4>
+                                      <ul>
+                                      <li>Iced Latte</li>
+                                      <li>Iced Flat White</li>
+                                      <li>Iced Mocha</li>
+                                      <li>Iced Vanilla Latte</li>
+                                      <li>Iced Caramel Latte</li>
+                                      <li>Iced Cookies Latte</li>
+                                      <li>Iced Pistachio Latte</li>
+                                      <li>Iced Cinnamon Roll Latte</li>
+                                      <li>Iced Salted Caramel</li>
+                                      <li>Iced Caramel Macchiato</li>
+                                      <li>Iced White Mocha</li>
+                                      <li>Iced Spanish Latte</li>
+                                      <li>Iced Spanish Pistachio</li>
+                                      <li>Iced Spanish Caramel</li>
+                                      <li>Iced Spanish Hazelnut</li>
+                                      </ul>
+                                  </div>
+
+                                  <!-- FRAPPE -->
+                                  <div class="menu-category_mobile">
+                                      <h4>FRAPPE</h4>
+                                      <ul>
+                                      <li>Coffee Frappe</li>
+                                      <li>Mocha Frappe</li>
+                                      <li>White Mocha Frappe</li>
+                                      <li>Caramel Frappe</li>
+                                      <li>Cookies Frappe</li>
+                                      <li>Salted Caramel Frappe</li>
+                                      <li>Pistachio Frappe</li>
+                                      </ul>
+                                  </div>
+
+                                  <!-- MATCHA -->
+                                  <div class="menu-category_mobile">
+                                      <h4>MATCHA</h4>
+                                      <ul>
+                                      <li>Hot Matcha</li>
+                                      <li>Iced Matcha</li>
+                                      <li>Iced Strawberry Matcha</li>
+                                      <li>Matcha Spanish Latte</li>
+                                      <li>Matcha White Chocolate Latte</li>
+                                      </ul>
+                                  </div>
+
+                                  <!-- TURKISH COFFEE -->
+                                  <div class="menu-category_mobile">
+                                      <h4>Turkish Coffee</h4>
+                                      <ul>
+                                      <li>French Coffee</li>
+                                      <li>Nutella Coffee</li>
+                                      <li>Turkish Coffee D (Double)</li>
+                                      <li>Turkish Coffee S (Single)</li>
+                                      </ul>
+                                  </div>
+
+                                  <!-- NON-COFFEE DRINKS -->
+                                  <div class="menu-category_mobile">
+                                      <h4>Non-Coffee Drinks</h4>
+                                      <ul>
+                                      <li>Tea</li>
+                                      <li>Flavored Tea</li>
+                                      <li>Hot Chocolate Classic</li>
+                                      <li>Hot Chocolate with Marshmallows</li>
+                                      <li>Hot Chocolate with Cookies</li>
+                                      <li>Salted Caramel Hot Chocolate</li>
+                                      <li>Hot Chocolate with Nuts</li>
+                                      <li>Iced Tea</li>
+                                      <li>Iced Chocolate</li>
+                                      </ul>
+                                  </div>
+
+                                  <!-- MILKSHAKES -->
+                                  <div class="menu-category_mobile">
+                                      <h4>Milkshakes</h4>
+                                      <ul>
+                                      <li>Vanilla</li>
+                                      <li>Chocolate</li>
+                                      <li>Caramel</li>
+                                      <li>Blueberry</li>
+                                      <li>Cookies & Cream</li>
+                                      <li>Strawberry</li>
+                                      <li>Nutella</li>
+                                      <li>Kiwi Mango</li>
+                                      </ul>
+                                  </div>
+
+                                  <!-- SMOOTHIES -->
+                                  <div class="menu-category_mobile">
+                                      <h4>Smoothies</h4>
+                                      <ul>
+                                      <li>Mango Passion Fruit</li>
+                                      <li>Mango Kiwi</li>
+                                      <li>Kiwi Passion Fruit</li>
+                                      <li>Blueberry</li>
+                                      <li>Passion Fruit</li>
+                                      <li>Mango Peach</li>
+                                      <li>Piña Colada</li>
+                                      <li>Lemon Mint</li>
+                                      </ul>
+                                  </div>
+
+                                  <!-- MOJITOS -->
+                                  <div class="menu-category_mobile">
+                                      <h4>Mojitos</h4>
+                                      <ul>
+                                      <li>Blueberry</li>
+                                      <li>Passion Fruit</li>
+                                      <li>Kiwi</li>
+                                      <li>Peach</li>
+                                      <li>Pineapple</li>
+                                      <li>Passion Pineapple</li>
+                                      <li>Mojito Red Bull</li>
+                                      </ul>
+                                  </div>
+
+                                  <!-- DESSERTS -->
+                                  <div class="menu-category_mobile">
+                                      <h4>Desserts</h4>
+                                      <ul>
+                                      <li>Carrot Cake</li>
+                                      <li>Honey Cake Classic</li>
+                                      <li>Tiramisu Cake</li>
+                                      <li>Truffle Cake</li>
+                                      <li>Matelda Cake</li>
+                                      <li>Éclair Nutella–Kinder</li>
+                                      <li>Éclair Pistachio</li>
+                                      <li>Chocolate Chunk Cookies</li>
+                                      <li>English Cake</li>
+                                      <li>Brownies</li>
+                                      <li>San Sebastian Cake (Topping)</li>
+                                      <li>San Sebastian Cake (Pistachio)</li>
+                                      </ul>
+                                  </div>
+
+                                  <!-- CROFFLE -->
+                                  <div class="menu-category_mobile">
+                                      <h4>Croffle</h4>
+                                      <ul>
+                                      <li>Ferrero Rocher</li>
+                                      <li>Smoked Turkey</li>
+                                      <li>Nutella</li>
+                                      <li>Feta & Zaatar</li>
+                                      <li>Pistachio</li>
+                                      <li>Mix Cheese</li>
+                                      <li>White Chocolate</li>
+                                      <li>Salami</li>
+                                      <li>Kinder</li>
+                                      </ul>
+                                  </div>
+
+                                  <!-- SANDWICHES -->
+                                  <div class="menu-category_mobile">
+                                      <h4>Sandwiches</h4>
+                                      <ul>
+                                      <li>Moroccan Chicken</li>
+                                      <li>Smoked Chicken</li>
+                                      </ul>
+                                  </div>
+
+                                  <!-- CROISSANT -->
+                                  <div class="menu-category_mobile">
+                                      <h4>Croissant</h4>
+                                      <ul>
+                                      <li>Plain</li>
+                                      <li>Smoked Turkey</li>
+                                      <li>Salami</li>
+                                      <li>Feta Cheese</li>
+                                      <li>Mix Cheese</li>
+                                      </ul>
+                                  </div>
+
+                                  <!-- ADD-ONS -->
+                                  <div class="menu-category_mobile">
+                                      <h4>Add-Ons</h4>
+                                      <ul>
+                                      <li>Espresso</li>
+                                      <li>Ice Cream</li>
+                                      <li>Vegan Milk</li>
+                                      <li>Flavour</li>
+                                      <li>Whipping Cream</li>
+                                      <li>Nutella</li>
+                                      <li>Pistachio</li>
+                                      <li>Boba</li>
+                                      </ul>
+                                  </div>
+
+                              </div>
+                          </li>
+                    </ul>
+                  </div>
+                </div>
+                
+                <li class=" none transition transform hover:scale-110 duration-300 ease-in-out cursor-pointer">
+                  <a href="###" class="m-10 text-white font-bold uppercase">About Us</a>
+                </li>
+              </ul>
+            </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+      <!-- button of nav </div>
+            <!- button of nav -->
+            <div class="list_icon flex gap-4 items-center me-5">
+              <button class="hover:bg-[#004D40] bg-[#1f635c] text-gold font-semibold px-6 py-3 rounded-xl transition shadow-md btn">
+                Order Now
+              </button>
+            </div>
+        </nav>
+
+    </header>
+    <!-- start of frist section -->
+    <section class="bg-main flex justify-between items-center ">
+      <!-- the div of contant in frist section -->
+      <div class="contant max-w-md ms-10">
+        <h1 class="text-6xl font-bold text-gray-800 mb-6 tracking-wide drop-shadow-[2px_2px_4px_rgba(0,0,0,0.5)]">HUSH</h1>
+        
+        <p class="text-gray-600 text-lg leading-relaxed mb-6 ">
+          Elevate your day with a sip of serenity. At 
+          <span class="font-semibold text-[#004D40]">HUSH</span>, we serve more than just coffee — we serve calm, crafted in every cup and dessert bite.
+        </p>
+
+        <button class="bg-[#004D40] hover:bg-[#1f635c] text-white font-semibold px-6 py-3 rounded-xl transition shadow-md">
+          Explore Our Menu
+        </button>
+      </div>
+
+        
+      </div>
+      <!-- the video of frist section  -->
+      <div class="relative  h-[550px] w-[500px] overflow-hidden rounded-xl me-20 shadow-2xl shadow-[#004d4055] video_div">
+        <video autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover ">
+          <source src="./img/v3.mp4" type="video/mp4">
+        </video>
+      </div>
+
+    </section>
+<!-- slider -->
+
+    <div class="shadow-section">
+        <div class="scrolling-container">
+            <div class="image-track">
+                <!-- First set of images -->
+                <div class="image-box">
+                    <div class="placeholder-text">صورة 1</div>
+                    <!-- <img src="image1.jpg" alt="صورة 1"> -->
+                </div>
+                <div class="image-box">
+                    <div class="placeholder-text">صورة 2</div>
+                    <!-- <img src="image2.jpg" alt="صورة 2"> -->
+                </div>
+                <div class="image-box">
+                    <div class="placeholder-text">صورة 3</div>
+                    <!-- <img src="image3.jpg" alt="صورة 3"> -->
+                </div>
+                <div class="image-box">
+                    <div class="placeholder-text">صورة 4</div>
+                    <!-- <img src="image4.jpg" alt="صورة 4"> -->
+                </div>
+                <div class="image-box">
+                    <div class="placeholder-text">صورة 5</div>
+                    <!-- <img src="image5.jpg" alt="صورة 5"> -->
+                </div>
+                <div class="image-box">
+                    <div class="placeholder-text">صورة 6</div>
+                    <!-- <img src="image6.jpg" alt="صورة 6"> -->
+                </div>
+
+                <!-- Duplicate set for infinite scrolling -->
+                <div class="image-box">
+                    <div class="placeholder-text">صورة 1</div>
+                    <!-- <img src="image1.jpg" alt="صورة 1"> -->
+                </div>
+                <div class="image-box">
+                    <div class="placeholder-text">صورة 2</div>
+                    <!-- <img src="image2.jpg" alt="صورة 2"> -->
+                </div>
+                <div class="image-box">
+                    <div class="placeholder-text">صورة 3</div>
+                    <!-- <img src="image3.jpg" alt="صورة 3"> -->
+                </div>
+                <div class="image-box">
+                    <div class="placeholder-text">صورة 4</div>
+                    <!-- <img src="image4.jpg" alt="صورة 4"> -->
+                </div>
+                <div class="image-box">
+                    <div class="placeholder-text">صورة 5</div>
+                    <!-- <img src="image5.jpg" alt="صورة 5"> -->
+                </div>
+                <div class="image-box">
+                    <div class="placeholder-text">صورة 6</div>
+                    <!-- <img src="image6.jpg" alt="صورة 6"> -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- section 2 -->
+    
+    <script src="./main.js"></script>
+</body>
